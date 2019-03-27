@@ -41,6 +41,14 @@ These snippets are available in any `.js` file. Start typing `js-` to see the me
 | `js-set-text-color` | function to change the text color for an element |
 | `js-set-background-color` | function to change the background color for an element |
 | `js-comment`   | outputs a comment |
+| `js-emit`   | function to emit a custom event |
+| `js-socket`   | function to listen and respond to a server event |
+| `js-timeout`   | a timeout waits for a custom time interval before running a function |
+| `js-internal`   | an interval runs a function on a repeated time interval |
+| `js-function`   | outputs a template for a javascript function |
+
+
+
 
 ---
 
