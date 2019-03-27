@@ -1,1 +1,1 @@
-Welcome to the sva-werewolf wiki!
+See the [rules of the game](rules-of-the-game)
