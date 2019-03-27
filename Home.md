@@ -22,8 +22,6 @@ This example shows a combination of:
 * the `css-box` snippet to output all the box related rules (eg. margin, padding)  
 * the `css-type` snippet to output some common type related rules.
 
-![css snippets example](../assets/css-snippets.gif)
-
 ---
 
 ### JS Snippets
